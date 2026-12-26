@@ -211,7 +211,7 @@ image = { version = "0.25.10", default-features = false, features = [
 # no file/network I/O of its own (it only ever consumes an already-decoded
 # `ColorImage` and returns a `String`), which is what makes it fit invariant 1.
 # Pinned to an exact pre-1.0 alpha; re-read its changelog before ever bumping.
-vtracer = "=1.0.0-alpha.4"
+vtracer = "=1.0.0"
 
 # Perceptual similarity for `compare_reference` — see ADR 019. Already builds
 # on the `image` crate above rather than bringing its own decoder, and gives
